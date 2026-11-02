@@ -1,6 +1,6 @@
 # Hosting for friends
 
-Run a server from your own PC while you play. It's free and takes about 5 minutes. The server is online only while your PC and Apoapsis are running; for an always-on world see **[[Hosting a 24-7 Server]]**.
+Run a server from your own PC while you play. It's free and takes about 5 minutes. The server is online only while your PC and Apoapsis are running; for an always-on world see **[[Hosting a Permanent Server]]**.
 
 **You need:** the free **.NET 6 Runtime** from Microsoft. KSP isn't needed for the server itself.
 
