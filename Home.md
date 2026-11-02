@@ -12,7 +12,7 @@
 
 ## Hosting
 - **[[Hosting for Friends]]**: run a server from your own PC while you play.
-- **[[Hosting a 24-7 Server]]**: rent a small cloud server so your world is always online.
+- **[[Hosting a Permanent Server]]**: rent a small cloud server so your world is always online.
 - **[[Server Mods]]**: choose mods for your server; players get them automatically.
 
 ## Help
