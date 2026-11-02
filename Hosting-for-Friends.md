@@ -16,6 +16,8 @@ Run a server from your own PC while you play. It's free and takes about 5 minute
 **Easiest: a virtual LAN** (no router changes)
 You and your friends all install the same one of **[Radmin VPN](https://www.radmin-vpn.com/)**, **[ZeroTier](https://www.zerotier.com/)** or **[Tailscale](https://tailscale.com/)** and join the same network. Use the IP it shows for you: Radmin starts with `26.`, Tailscale with `100.`.
 
+👉 **Never used one? Follow the step-by-step [[Virtual LAN Guide]]** (setting up Radmin VPN, ZeroTier or Tailscale for you and your friends).
+
 **Or: port forwarding**
 On your router, forward **UDP 8800** and **TCP 8800** to your PC, then give friends your public IP (search "what is my IP").
 
