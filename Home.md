@@ -12,6 +12,7 @@
 
 ## Hosting
 - **[[Hosting for Friends]]**: run a server from your own PC while you play.
+- **[[Virtual LAN Guide]]**: set up Radmin VPN, ZeroTier or Tailscale so friends can join without port forwarding.
 - **[[Hosting a Permanent Server]]**: rent a small cloud server so your world is always online.
 - **[[Server Mods]]**: choose mods for your server; players get them automatically.
 
