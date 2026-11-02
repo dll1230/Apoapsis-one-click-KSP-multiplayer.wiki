@@ -6,6 +6,7 @@
 
 **Hosting**
 - [[Hosting for Friends]]
+- [[Virtual LAN Guide]] (Radmin etc.)
 - [[Hosting a Permanent Server]]
 - [[Server Mods]]
 
