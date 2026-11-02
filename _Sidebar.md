@@ -6,7 +6,7 @@
 
 **Hosting**
 - [[Hosting for Friends]]
-- [[Hosting a 24-7 Server]]
+- [[Hosting a Permanent Server]]
 - [[Server Mods]]
 
 **Help**
